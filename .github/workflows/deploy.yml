@@ -15,10 +15,10 @@ jobs:
       - run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
-          NEXT_PUBLIC_FIREBASE_API_KEY: ${{ secrets.NEXT_PUBLIC_FIREBASE_API_KEY }}
-          NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: ${{ secrets.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN }}
-          NEXT_PUBLIC_FIREBASE_PROJECT_ID: ${{ secrets.NEXT_PUBLIC_FIREBASE_PROJECT_ID }}
-          NEXT_PUBLIC_FIREBASE_APP_ID: ${{ secrets.NEXT_PUBLIC_FIREBASE_APP_ID }}
+          NEXT_PUBLIC_FIREBASE_API_KEY: AIzaSyCcMS5UDseAJY4RlRRvRUstOIWzyZoM-v0
+          NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: ugnay-4399f.firebaseapp.com
+          NEXT_PUBLIC_FIREBASE_PROJECT_ID: ugnay-4399f
+          NEXT_PUBLIC_FIREBASE_APP_ID: 1:330249533945:web:0100d94c958d8ff2282528
       - uses: actions/upload-pages-artifact@v3
         with: { path: out }
   deploy:
